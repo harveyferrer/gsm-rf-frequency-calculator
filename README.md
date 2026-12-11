@@ -108,3 +108,52 @@ Electronics Engineering | Failure Analysis | Quality Engineering | Python Learni
 ## License
 
 This project is licensed under the MIT License. See the `LICENSE` file for details.
+
+
+## Graphical User Interface (GUI v2.1)
+
+The GSM RF Frequency Calculator also includes a Windows graphical user interface developed using Python Tkinter.
+
+### GUI Features
+
+- Dropdown selection for GSM 900, DCS 1800, and PCS 1900.
+- Automatic display of the valid uplink frequency range.
+- Uplink-to-downlink frequency calculations.
+- Automatic duplex spacing selection.
+- Input validation with error messages.
+- Calculate and Clear buttons.
+- Enter-key shortcut for calculations.
+- Formatted frequency results.
+
+### How to Run the GUI
+
+1. Install Python 3 with Tkinter support.
+2. Download or clone this repository.
+3. Open the project folder in PyCharm or another Python environment.
+4. Run `gsm_rf_gui.py`.
+
+Alternatively, open a terminal in the project directory and execute:
+
+```bash
+python gsm_rf_gui.py
+```
+
+The graphical calculator will open in a separate Windows application window.
+
+### Example Calculation
+
+**Selected band:** GSM 900
+
+**Uplink frequency:** 900.20 MHz
+
+**Duplex spacing:** 45 MHz
+
+**Calculated downlink:** 945.20 MHz
+
+### GUI Screenshot
+
+A screenshot of the Windows application will be added to this section.
+
+### GUI Version
+
+Version 2.1 — Tkinter desktop application.
