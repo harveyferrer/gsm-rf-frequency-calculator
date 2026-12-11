@@ -152,7 +152,7 @@ The graphical calculator will open in a separate Windows application window.
 
 ### GUI Screenshot
 
-A screenshot of the Windows application will be added to this section.
+![GSM RF Frequency Calculator GUI v2.1](gsm_rf_gui_v2_1.png)
 
 ### GUI Version
 
