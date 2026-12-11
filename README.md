@@ -157,3 +157,31 @@ The graphical calculator will open in a separate Windows application window.
 ### GUI Version
 
 Version 2.1 — Tkinter desktop application.
+
+
+## Windows Executable — Build Status
+
+The GSM RF Frequency Calculator GUI v2.1 was successfully packaged into a Windows executable using PyInstaller 6.22.3.
+
+**Current status:**
+
+- Executable build: Successful.
+- Microsoft Defender custom scan: Completed with zero threats detected.
+- Windows Smart App Control: Blocked the unsigned executable.
+- Standalone execution testing: Pending.
+
+The executable is currently unsigned. Windows Smart App Control may block applications that are not signed or recognized as trusted.
+
+**Recommended method to run the GUI:**
+
+```powershell
+python gsm_rf_gui.py
+```
+
+This launches the tested Tkinter application using an installed Python interpreter.
+
+**Future enhancement:** Investigate trusted code signing and verify compatibility with Windows Smart App Control before distributing the standalone executable.
+
+Windows security protections should remain enabled.
+
+**Release status:** Python command-line calculator v1.0 and Tkinter GUI v2.1 are published. Standalone Windows executable distribution is pending.
